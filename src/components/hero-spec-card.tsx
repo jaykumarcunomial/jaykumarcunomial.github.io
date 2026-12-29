@@ -20,22 +20,20 @@ export function HeroSpecCard() {
           <button
             type="button"
             onClick={() => setTab("profile")}
-            className={`rounded-md px-2.5 py-1 font-mono text-[11px] font-medium transition-colors ${
-              tab === "profile"
-                ? "bg-[var(--bg-subtle)] text-[var(--fg)]"
-                : "text-[var(--fg-subtle)] hover:text-[var(--fg)]"
-            }`}
+            className={`rounded-md px-2.5 py-1 font-mono text-[11px] font-medium transition-colors ${tab === "profile"
+              ? "bg-[var(--bg-subtle)] text-[var(--fg)]"
+              : "text-[var(--fg-subtle)] hover:text-[var(--fg)]"
+              }`}
           >
             profile.ts
           </button>
           <button
             type="button"
             onClick={() => setTab("impact")}
-            className={`rounded-md px-2.5 py-1 font-mono text-[11px] font-medium transition-colors ${
-              tab === "impact"
-                ? "bg-[var(--bg-subtle)] text-[var(--fg)]"
-                : "text-[var(--fg-subtle)] hover:text-[var(--fg)]"
-            }`}
+            className={`rounded-md px-2.5 py-1 font-mono text-[11px] font-medium transition-colors ${tab === "impact"
+              ? "bg-[var(--bg-subtle)] text-[var(--fg)]"
+              : "text-[var(--fg-subtle)] hover:text-[var(--fg)]"
+              }`}
           >
             impact.json
           </button>
@@ -51,7 +49,7 @@ export function HeroSpecCard() {
               {"  "}name: <span className="text-[var(--fg)]">&quot;Jay Kumar Sahu&quot;</span>,{"\n"}
               {"  "}role: <span className="text-[var(--fg)]">&quot;Senior Software Engineer&quot;</span>,{"\n"}
               {"  "}location: <span className="text-[var(--fg)]">&quot;Raipur, India&quot;</span>,{"\n"}
-              {"  "}experience: <span className="text-[var(--fg)]">&quot;4+ years&quot;</span>,{"\n"}
+              {"  "}experience: <span className="text-[var(--fg)]">&quot;5+ years&quot;</span>,{"\n"}
               {"  "}focus: [{"\n"}
               {"    "}<span className="text-[var(--fg)]">&quot;Next.js &amp; React Architecture&quot;</span>,{"\n"}
               {"    "}<span className="text-[var(--fg)]">&quot;Agentic AI &amp; LangGraph&quot;</span>,{"\n"}

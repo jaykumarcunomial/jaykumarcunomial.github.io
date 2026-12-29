@@ -43,26 +43,24 @@ export interface CapabilityItem {
 }
 
 export const profile = {
-  name: "Jay Kumar Sahu",
-  initials: "JKS",
+  name: "Jay Kumar",
+  initials: "JK",
   role: "Senior Software Engineer",
   specialization: "Frontend & AI Systems",
   headline: "Architecting scalable web platforms & real-time Agentic AI interfaces.",
   summary:
-    "Senior Frontend & AI Software Engineer with 4+ years of progressive experience architecting scalable web applications, design systems, and real-time Agentic AI interfaces using Next.js, React, and TypeScript. Proven track record of cutting Largest Contentful Paint (LCP) by 50%, refactoring 70%+ of legacy enterprise UIs, and orchestrating production RAG and LangGraph workflows with sub-millisecond search. Recognized for cross-functional technical leadership—aligning product, design, and backend teams around shared API contracts and high-velocity delivery.",
+    "Senior Frontend & AI Software Engineer with 5+ years of progressive experience architecting scalable web applications, design systems, and real-time Agentic AI interfaces using Next.js, React, and TypeScript. Proven track record of cutting Largest Contentful Paint (LCP) by 50%, refactoring 70%+ of legacy enterprise UIs, and orchestrating production RAG and LangGraph workflows with sub-millisecond search. Recognized for cross-functional technical leadership—aligning product, design, and backend teams around shared API contracts and high-velocity delivery.",
   location: "Raipur, India",
   email: "jaykumar1999k@gmail.com",
-  phone: "+917999928426",
-  phoneDisplay: "+91 79999 28426",
-  handle: "dev-jaykumar",
-  profileUrl: "https://github.com/dev-jaykumar",
+  handle: "LinkedIn",
+  profileUrl: "https://www.linkedin.com/in/dev-jaykumar/",
   availability: "Open to senior engineering roles & advisory",
   spokenLanguages: ["English", "Hindi"],
 } as const;
 
 export const metrics = [
   {
-    value: "4+",
+    value: "5+",
     label: "Years Experience",
     detail: "Design Analyst to Senior Engineer",
   },

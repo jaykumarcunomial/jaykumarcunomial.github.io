@@ -8,7 +8,6 @@ import {
   LinkIcon,
   MailIcon,
   MapPinIcon,
-  PhoneIcon,
   ServerIcon,
   SparklesIcon,
 } from "@/components/icons";
@@ -120,9 +119,8 @@ export default function Home() {
               {metrics.map((metric, idx) => (
                 <div
                   key={metric.label}
-                  className={`py-8 sm:py-10 ${
-                    idx % 2 === 1 ? "border-l border-[var(--border)] pl-5 lg:border-l-0" : "pr-5"
-                  } lg:px-8 lg:first:pl-0 lg:last:pr-0`}
+                  className={`py-8 sm:py-10 ${idx % 2 === 1 ? "border-l border-[var(--border)] pl-5 lg:border-l-0" : "pr-5"
+                    } lg:px-8 lg:first:pl-0 lg:last:pr-0`}
                 >
                   <p className="font-mono text-3xl font-semibold tracking-tight text-[var(--fg)] sm:text-4xl">
                     {metric.value}
@@ -220,9 +218,8 @@ export default function Home() {
                   </div>
 
                   <span
-                    className={`absolute left-0 top-2 h-3.5 w-3.5 rounded-full border-2 border-[var(--bg)] md:left-[179px] ${
-                      index === 0 ? "bg-[var(--accent)]" : "bg-[var(--border-strong)]"
-                    }`}
+                    className={`absolute left-0 top-2 h-3.5 w-3.5 rounded-full border-2 border-[var(--bg)] md:left-[179px] ${index === 0 ? "bg-[var(--accent)]" : "bg-[var(--border-strong)]"
+                      }`}
                     aria-hidden="true"
                   />
 
@@ -373,9 +370,8 @@ export default function Home() {
               {education.map((edu, idx) => (
                 <div
                   key={edu.institution}
-                  className={`surface-card flex flex-col justify-between rounded-2xl p-6 ${
-                    idx === 0 ? "md:border-[var(--accent)]/40" : ""
-                  }`}
+                  className={`surface-card flex flex-col justify-between rounded-2xl p-6 ${idx === 0 ? "md:border-[var(--accent)]/40" : ""
+                    }`}
                 >
                   <div>
                     <div className="flex items-center justify-between gap-2">
@@ -423,7 +419,7 @@ export default function Home() {
                   </h2>
                   <p className="mt-4 text-base leading-relaxed text-[var(--fg-muted)]">
                     Interested in discussing Senior Frontend, AI Systems, or full-stack
-                    engineering opportunities? Reach out directly via email or phone.
+                    engineering opportunities? Reach out directly via email.
                   </p>
 
                   <div className="mt-7 flex flex-wrap gap-3">
@@ -448,6 +444,7 @@ export default function Home() {
                 </div>
 
                 <div className="grid gap-3 lg:col-span-6">
+                  {/* Email */}
                   <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-[var(--border)] bg-[var(--bg)] p-4 sm:p-5">
                     <div className="flex min-w-0 items-center gap-3">
                       <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[var(--accent-soft)] text-[var(--accent)]">
@@ -466,24 +463,7 @@ export default function Home() {
                     <CopyButton value={profile.email} label="email" />
                   </div>
 
-                  <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-[var(--border)] bg-[var(--bg)] p-4 sm:p-5">
-                    <div className="flex min-w-0 items-center gap-3">
-                      <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[var(--accent-soft)] text-[var(--accent)]">
-                        <PhoneIcon className="h-4 w-4" />
-                      </span>
-                      <div className="min-w-0">
-                        <p className="text-xs text-[var(--fg-subtle)]">Phone</p>
-                        <a
-                          href={`tel:${profile.phone}`}
-                          className="block truncate text-sm font-medium text-[var(--fg)] hover:underline"
-                        >
-                          {profile.phoneDisplay}
-                        </a>
-                      </div>
-                    </div>
-                    <CopyButton value={profile.phone} label="phone number" />
-                  </div>
-
+                  {/* Location */}
                   <div className="flex items-center gap-3 rounded-2xl border border-[var(--border)] bg-[var(--bg)] p-4 sm:p-5">
                     <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[var(--accent-soft)] text-[var(--accent)]">
                       <MapPinIcon className="h-4 w-4" />

@@ -13,11 +13,12 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Jay Kumar Sahu — Senior Software Engineer (Frontend & AI Systems)",
+  title: "Jay Kumar — Senior Software Engineer (Frontend & AI Systems)",
   description:
-    "Portfolio of Jay Kumar Sahu, Senior Frontend & AI Software Engineer with 4+ years of experience building scalable Next.js applications, design systems, and Agentic AI / RAG workflows.",
+    "Portfolio of Jay Kumar, Senior Frontend & AI Software Engineer with 5+ years of experience building scalable Next.js applications, design systems, and Agentic AI / RAG workflows.",
   keywords: [
     "Jay Kumar Sahu",
+    "Jay Kumar",
     "Senior Software Engineer",
     "Frontend Engineer",
     "AI Systems",
@@ -29,7 +30,7 @@ export const metadata: Metadata = {
     "RAG",
   ],
   openGraph: {
-    title: "Jay Kumar Sahu — Senior Software Engineer (Frontend & AI Systems)",
+    title: "Jay Kumar — Senior Software Engineer (Frontend & AI Systems)",
     description:
       "Architecting scalable web platforms, design systems, and real-time Agentic AI interfaces using Next.js, React, and TypeScript.",
     type: "website",
