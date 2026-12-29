@@ -107,7 +107,7 @@ export const capabilities: CapabilityItem[] = [
 
 export const experiences: ExperienceItem[] = [
   {
-    role: "Software Engineer 2",
+    role: "Senior Software Engineer",
     type: "Full-time",
     company: "Cunomial Technologies",
     period: "May 2022 – May 2026",
@@ -145,6 +145,19 @@ export const experiences: ExperienceItem[] = [
     ],
     technologies: ["GCP", "New Relic", "Azure", "SEO Analytics"],
   },
+  {
+    role: "Freelance Developer",
+    type: "Freelancing",
+    company: "Self Employed",
+    period: "Jan 2018 - Sep 2021",
+    location: "Remote",
+    highlights: [
+      "Developed custom websites for local businesses and organizations.",
+      "Implemented SEO strategies to increase organic search visibility.",
+    ],
+    technologies: ["HTML", "CSS", "JavaScript", "PHP", "WordPress"],
+
+  }
 ];
 
 export const projects: ProjectItem[] = [
@@ -264,22 +277,22 @@ export const education: EducationItem[] = [
   {
     institution: "International Institute of Information Technology (IIIT)",
     location: "Naya Raipur, CG",
-    degree: "B.Tech / B.E.",
+    degree: "B.Tech",
     period: "2021",
-    score: "CGPA: 8.2",
+    score: "CGPA: 8.17",
   },
   {
     institution: "Nalanda Academy",
     location: "Kota, RJ",
     degree: "Class XII",
-    period: "2017 – 2021",
-    score: "91.2%",
+    period: "2017",
+    score: "Score: 91.2%",
   },
   {
     institution: "Holy Hearts Educational Academy",
     location: "Raipur, CG",
     degree: "Class X",
-    period: "2015 – 2017",
-    score: "89.5%",
+    period: "2015",
+    score: "Score: 89.5%",
   },
 ];
